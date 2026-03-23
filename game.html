@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel">
+        <div class="topbar">
+          <div>
+            <p class="eyebrow">Classic Arcade</p>
+            <h1>Snake</h1>
+          </div>
+          <div class="scorecard">
+            <span>Score</span>
+            <strong id="score">0</strong>
+          </div>
+        </div>
+
+        <div class="statusbar">
+          <p id="status">Press any arrow key or WASD to start.</p>
+          <div class="actions">
+            <button id="home-button" type="button">Home</button>
+            <button id="pause-button" type="button">Pause</button>
+            <button id="restart-button" type="button">Restart</button>
+          </div>
+        </div>
+
+        <div class="meta">
+          <span id="level-label">Medium</span>
+          <span id="grid-label">16x16</span>
+          <span id="speed-label">140 ms</span>
+        </div>
+
+        <div
+          id="board"
+          class="board"
+          role="grid"
+          aria-label="Snake game board"
+        ></div>
+
+        <div class="controls" aria-label="Touch controls">
+          <button class="control up" type="button" data-direction="up">Up</button>
+          <button class="control left" type="button" data-direction="left">Left</button>
+          <button class="control down" type="button" data-direction="down">Down</button>
+          <button class="control right" type="button" data-direction="right">Right</button>
+        </div>
+
+        <p class="help">
+          Arrow keys or WASD to move. Space pauses. Restart resets the run after a
+          crash or at any time.
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

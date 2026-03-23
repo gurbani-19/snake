@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake Home</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel home-panel">
+        <p class="eyebrow">Classic Arcade</p>
+        <h1>Snake</h1>
+        <p class="intro">
+          Pick a difficulty and start a fresh run with the classic snake loop.
+        </p>
+
+        <fieldset class="level-picker">
+          <legend>Level</legend>
+          <label class="level-option">
+            <input type="radio" name="level" value="easy" />
+            <span>Easy</span>
+          </label>
+          <label class="level-option">
+            <input type="radio" name="level" value="medium" />
+            <span>Medium</span>
+          </label>
+          <label class="level-option">
+            <input type="radio" name="level" value="hard" />
+            <span>Hard</span>
+          </label>
+        </fieldset>
+
+        <p id="level-preview" class="preview"></p>
+
+        <div class="home-actions">
+          <button id="start-button" type="button">New Game</button>
+        </div>
+
+        <p class="help">
+          Easy uses a smaller, slower board. Hard uses a larger board and much
+          faster movement.
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="./home.js"></script>
+  </body>
+</html>
